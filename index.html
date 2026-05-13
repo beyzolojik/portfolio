@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" data-color-theme="blue">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayse Beyza GÜRSOY | AI/ML Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Ayşe Beyza GÜRSOY <span>Portfolio</span></div>
+      <div class="header-right">
+        <nav class="nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#tech-table">Tech Stack</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <a href="admin/login.php">Admin</a>
+        </nav>
+        <div class="theme-swatches" role="group" aria-label="Accent color theme">
+          <button type="button" class="theme-swatch theme-swatch--blue" data-color-theme="blue" aria-pressed="true" title="Blue theme"></button>
+          <button type="button" class="theme-swatch theme-swatch--purple" data-color-theme="purple" aria-pressed="false" title="Purple theme"></button>
+          <button type="button" class="theme-swatch theme-swatch--red" data-color-theme="red" aria-pressed="false" title="Red theme"></button>
+          <button type="button" class="theme-swatch theme-swatch--yellow" data-color-theme="yellow" aria-pressed="false" title="Yellow theme"></button>
+          <button type="button" class="theme-swatch theme-swatch--green" data-color-theme="green" aria-pressed="false" title="Green theme (terminal)"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div id="hero-matrix" class="matrix-container" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Ayşe Beyza GÜRSOY</h1>
+          <p class="subtitle">
+            A passionate <span class="accent">AI/ML Engineer</span> building intelligent, data-driven solutions with real-world impact.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="#contact" class="btn ghost">Contact Me</a>
+            <button id="theme-toggle" type="button" class="btn ghost" aria-label="Toggle theme">Dark/Light</button>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="photo-circle">
+            <img class="profile-image" src="images/resim.jpg" alt="Ayse Beyza GÜRSOY profile photo" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-intro">
+          Software Engineering student with strong proficiency in Python and Java, and a deep passion for Machine Learning and Artificial Intelligence.
+        </p>
+        <div class="grid two-cols">
+          <div>
+            <h3 class="subheading">Who I am</h3>
+            <p>
+              I am highly motivated to design intelligent systems, analyze data-driven problems, and develop scalable software solutions that create real-world impact.
+              I continuously improve my technical skills while closely following advancements in AI, ML, and modern software engineering practices.
+            </p>
+            <p>
+              In parallel, I am strengthening my German and Spanish language skills to thrive in international and multicultural tech environments.
+              Curious, disciplined, and growth-oriented, I am eager to contribute to innovative teams where technology, intelligence, and creativity come together.
+            </p>
+          </div>
+          <div>
+            <h3 class="subheading">Skills</h3>
+            <ul class="skills-list">
+              <li>Python</li>
+              <li>Java</li>
+              <li>TensorFlow</li>
+              <li>PyTorch</li>
+              <li>Scikit-learn</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tech-table" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Technical Snapshot</h2>
+        <p class="section-intro">A quick overview of my current technology focus areas.</p>
+        <div style="overflow-x:auto; margin-top:1.5rem;">
+          <table class="projects-table">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Technologies</th>
+                <th>Level</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Programming</td>
+                <td>Python, Java</td>
+                <td>Advanced</td>
+              </tr>
+              <tr>
+                <td>Machine Learning</td>
+                <td>TensorFlow, PyTorch, Scikit-learn</td>
+                <td>Intermediate/Advanced</td>
+              </tr>
+              <tr>
+                <td>Web Stack</td>
+                <td>HTML5, CSS3, JavaScript, PHP, MySQL</td>
+                <td>Intermediate</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-intro">
+          Projects are dynamically loaded from the database.
+        </p>
+        <div class="grid three-cols project-grid" id="project-grid">
+          <article class="card project-card">
+            <h3>Loading projects...</h3>
+            <p>Please wait while projects are fetched from the server.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <!-- Vanta NET (Three.js) — bottom layer; Contact content stacks above via CSS z-index -->
+      <div id="contact-vanta-bg" class="contact-vanta-bg" aria-hidden="true"></div>
+      <div class="container contact-section-inner">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-intro">
+          Have a question or want to work together? Send me a message using the form below.
+        </p>
+
+        <div class="grid two-cols contact-grid">
+          <div>
+            <h3 class="subheading">Details</h3>
+            <ul class="contact-details">
+              <li><strong>Email</strong>: <a href="mailto:aysebeyzagursoy@gmail.com">aysebeyzagursoy@gmail.com</a></li>
+              <li><strong>Location</strong>: Istanbul, Turkiye</li>
+              <li><strong>GitHub</strong>: <a href="https://github.com/beyzolojik" target="_blank" rel="noopener noreferrer">github.com/beyzolojik</a></li>
+              <li><strong>LinkedIn</strong>: <a href="https://www.linkedin.com/in/ay%C5%9Fe-beyza-g%C3%BCrsoy-732524250/?skipRedirect=true" target="_blank" rel="noopener noreferrer">View profile</a></li>
+            </ul>
+          </div>
+
+          <form id="contact-form" class="card contact-form" action="gonder.php" method="POST" novalidate>
+            <div class="field">
+              <label for="full_name">Full Name</label>
+              <input type="text" id="full_name" name="full_name" placeholder="Your name" required />
+              <span class="error" data-for="full_name"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <span class="error" data-for="email"></span>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+              <span class="error" data-for="message"></span>
+            </div>
+            <button type="submit" class="btn primary full-width">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Ayse Beyza GÜRSOY. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Three.js r134 must load before Vanta (NET effect depends on window.THREE) -->
+  <script src="three.r134.min.js"></script>
+  <script src="vanta.net.min.js"></script>
+  <script src="script.js"></script>
+  <!-- Contact section Vanta NET + theme tinting (separate from script.js) -->
+  <script src="contact-vanta-init.js"></script>
+</body>
+</html>
+
